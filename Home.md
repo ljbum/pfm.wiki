@@ -30,6 +30,9 @@ var Cash = {
   
 };
 Cash.earn();
+Cash.earn.prototype.isAnnual = false;
+Cash.earn.prototype.isMonthly = true;
+
 Cash.lend();
 Cash.borrow();
 Cash.donate();
